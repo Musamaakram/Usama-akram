@@ -3,23 +3,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pricing Card</title>
+    <title>Mortgage Calculator</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="pricing-card">
-        <div class="card-header">
-            <h2>Basic</h2>
-            <p class="price">$19.99<span>/month</span></p>
-        </div>
-        <ul class="features">
-            <li>10GB Storage</li>
-            <li>1 User</li>
-            <li>Email Support</li>
-        </ul>
-        <div class="card-footer">
-            <button class="btn">Sign Up</button>
-        </div>
+    <div class="calculator-container">
+        <h1>Mortgage Calculator</h1>
+        <form id="mortgage-form">
+            <div class="form-group">
+                <label for="loan-amount">Loan Amount</label>
+                <input type="number" id="loan-amount" placeholder="Enter loan amount" required>
+            </div>
+            <div class="form-group">
+                <label for="interest-rate">Interest Rate (%)</label>
+                <input type="number" id="interest-rate" step="0.01" placeholder="Enter interest rate" required>
+            </div>
+            <div class="form-group">
+                <label for="loan-term">Loan Term (Years)</label>
+                <input type="number" id="loan-term" placeholder="Enter loan term" required>
+            </div>
+            <button type="submit" class="btn">Calculate</button>
+        </form>
+        <div id="result" class="result-container"></div>
     </div>
+    <script src="script.js"></script>
 </body>
 </html>
